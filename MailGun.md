@@ -3,7 +3,8 @@ PiggyAuth uses MailGun to send emails. To setup, go on mailgun.com and register.
     api: YOUR_KEY
     public-api: YOUR_PUBLIC_KEY
     domain: YOUR_DOMAIN
-    from: PiggyAuth <postmaster@YOUR_DOMAIN>`
+    from: PiggyAuth <postmaster@YOUR_DOMAIN>
+`
 Restart after.  Enjoy!
 
 **FAQ******
