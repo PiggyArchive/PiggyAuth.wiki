@@ -1,6 +1,6 @@
 # MailGun
 PiggyAuth uses MailGun's API to send emails. <br>
-To setup MailGun, you will have to register and add a domain to your account. You can find information to setup your domain [here](https://documentation.mailgun.com/user_manual.html). After this has been done, head over to your control panel and get your api and public api keys. Once you have got that, everything should be straightforward.
+To setup MailGun, you will have to register and add a domain to your account. You can find information to setup your domain [here](https://documentation.mailgun.com/user_manual.html). After this has been done, head over to your [dashboard](https://app.mailgun.com/app/dashboard) and get your api and public api keys. Input your domain that you have added and everything should be working fine. Keep in mind, your domain must be in the `Active` state to be working.
 
 ```
  mailgun:
