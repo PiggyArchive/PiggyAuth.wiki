@@ -7,7 +7,7 @@ PiggyAuth uses MailGun to send emails. To setup, go on mailgun.com and register.
 `
 Restart after.  Enjoy!
 
-**FAQ******
+**FAQ***
 
 Is it free?
 Yes, you get 10,000 emails free a month.
