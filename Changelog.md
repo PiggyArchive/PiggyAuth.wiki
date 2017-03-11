@@ -40,6 +40,7 @@
 * Mail Gun support
 * Hash Cost
 * Allow Head Movement
+* Disable accounts from using pin
 
 ### v2.0.0
 * Improved xbox bypass
