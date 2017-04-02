@@ -34,6 +34,7 @@
 * Boss Bar
 * Pin safe guard
 * Block usernames as passwords
-* No YAML
 * Constant updates!
+* Sessions
+* Sessions Manager
 * Pig-Made!!! :pig:
