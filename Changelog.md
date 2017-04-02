@@ -1,3 +1,7 @@
+### v3.0.0 - Rewrite
+* Sessions
+* Session Manager
+
 ### v2.0.1
 * Checks if player trying to connect has same uuid as current player with same name
 * Hides items til authenticated
