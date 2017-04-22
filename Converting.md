@@ -10,7 +10,7 @@
 INFO: The default file name is `players.db` and the default table name is `players`. For this to work, make sure you have the sqlite3 extension installed.
 
 ### MySQL
-- Run `/convert simpleauth mysql <db> <host> <user> <password> <name> <port> <table>`. <!-- ex: `/convert simpleauth mysql simpleauth localhost root mylegitpassword simpleauth 3306 players` --> </br>
+- Run `/convert simpleauth mysql <host> <user> <password> <name> <port> <table>`. ex: `/convert simpleauth mysql localhost root mylegitpassword simpleauth 3306 players`</br>
 INFO: The default table name created will is `simpleauth_players`. For this to work, make sure you have the mysql extension installed.
 
 ## ServerAuth
@@ -21,6 +21,6 @@ INFO: The default table name created will is `simpleauth_players`. For this to w
 INFO: The default encryption algorithm is sha256
 
 ### MySQL
-- Run `/convert serverauth mysql <db> <host> <user> <password> <name> <port> <table> <algorithm>`. </br>
+- Run `/convert serverauth mysql <host> <user> <password> <name> <port> <table> <algorithm>`. ex: `/convert serverauth mysql localhost root mylegitpassword serverauth 3306 players sha256`. </br>
 INFO: The default table name is `simpleauth_players` The default encryption algorithm is sha256. For this to work, make sure you have the mysql extension installed.
 
