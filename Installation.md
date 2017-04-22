@@ -1,4 +1,4 @@
-## Installation Guide
+### Installation Guide
  - **Windows & Linux**
    - (WINDOWS) Make sure you have the `php_sqlite3.dll` package installed in the bins folder and `extension=php_sqlite3.dll` is in `php.ini`.
    - (LINUX) Make sure you have the sqlite3 package installed. If you don't, run: `sudo apt-get php7.0-sqlite3`
