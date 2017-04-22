@@ -1,6 +1,15 @@
 ### v3.0.0 - Rewrite
 * Sessions
 * Session Manager
+* Move confirmPassword, confirmedPassword, giveEmail, keepCape, joinMessage, messagetick, timeouttick, tries, wither, & startSession to Session class
+* Email Manager
+* JSON & YML Support
+* SimpleAuth to PiggyAuth
+* ServerAuth to PiggyAuth
+* Tries for /forgetpassword
+* Implement PlayerTimeoutEvent (currently unused)
+* Auto Updater
+* Individual player languages
 
 ### v2.0.1
 * Checks if player trying to connect has same uuid as current player with same name
