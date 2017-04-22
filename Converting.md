@@ -1,3 +1,6 @@
+## Notice
+If you started using MySQL or SQLite3 for PiggyAuth before v3.0.0 and want to use the converter, please change the password length to 200 or more for your database. 
+
 ## SimpleAuth
 
 ### YML
