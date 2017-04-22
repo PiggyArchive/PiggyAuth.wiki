@@ -1,3 +1,4 @@
+### Features
 * No permission bugs
 * Preregister Command
 * Unregister Command
