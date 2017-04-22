@@ -18,24 +18,29 @@
 * Account Bypass
 * Chat Login
 * Email Support
+* Email Manager
 * Password Filters
 * Config Updater
-* Items dont't show til logged in
+* Items don't show till logged in
 * Capes for registered players
 * More configurable
 * Progress Reports
 * Keys! :key:
-* Hold join messages & prevent quit messages for unathenticated users
+* Hold join messages & prevent quit messages for unauthenticated users
 * Join messages for new players
 * Return to spawn when logged in
-* Hide players til logged in
-* Adventure mode til logged in
+* Hide players till logged in
+* Adventure mode till logged in
 * Hides health, hunger, xp, effects
 * Stop effects from ticking
 * Boss Bar
 * Pin safe guard
 * Block usernames as passwords
-* Constant updates!
 * Sessions
 * Sessions Manager
+* JSON & YML Support
+* Conversions for SimpleAuth and ServerAuth to PiggyAuth
+* Individual player languages
+* Auto Updater
+* Constant updates!
 * Pig-Made!!! :pig:
