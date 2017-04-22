@@ -10,6 +10,7 @@
 * Implement PlayerTimeoutEvent (currently unused)
 * Auto Updater
 * Individual player languages
+* Bug fixes
 
 ### v2.0.1
 * Checks if player trying to connect has same uuid as current player with same name
