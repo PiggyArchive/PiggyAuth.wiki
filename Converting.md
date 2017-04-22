@@ -18,7 +18,7 @@ INFO: The default table name is `simpleauth_players`. For this to work, make sur
 ### YML
 - Place your ServerAuth files into the `convert` folder in `plugins/PiggyAuth`.
 - Then you do `/convert serverauth yml <directory> <algorithm>`. Example: `/convert serverauth yml players sha256`</br>
-INFO: The default encryption algorithm is sha256
+INFO: The default encryption algorithm is sha256.
 
 ### MySQL
 - Run `/convert serverauth mysql <host> <user> <password> <name> <port> <table> <algorithm>`. Example: `/convert serverauth mysql localhost user password serverauth 3306 players sha256`. </br>
