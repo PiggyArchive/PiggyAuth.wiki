@@ -1,20 +1,26 @@
-# SimpleAuth
+## SimpleAuth
 
 ### YML
-To convert from YML, you put the folder with files in the folder called `convert` in `plugins/PiggyAuth`. Then you do `/convert simpleauth yml <directory>`.
+- Place your SimpleAuth files into the `convert` folder in `plugins/PiggyAuth`.
+- Run `/convert simpleauth yml <directory>`. Example: `/convert simpleauth yml players/a/files`
 
 ### SQLite3
-To convert from SQLite3, you put the database file in the folder called `convert` in `plugins/PiggyAuth`. Then you do `/convert simpleauth sqlite3 <file> <table>` The default file name is players.db and the default table name is `players`.
+- Place your SimpleAuth database into the `convert` folder in `plugins/PiggyAuth`.
+- Run `/convert simpleauth sqlite3 <file> <table>`. ex: `convert simpleauth sqlite3 simpleauth.db players` </br>
+INFO: The default file name is `players.db` and the default table name is `players`. For this to work, make sure you have the sqlite3 extension installed.
 
 ### MySQL
-To convert from MySQL, you put the database file in the folder called `convert` in `plugins/PiggyAuth`. Then you do `/convert simpleauth mysql <db> <host> <user> <password> <name> <port> <table>` The default table name is `simpleauth_players`.
+- Run `/convert simpleauth mysql <db> <host> <user> <password> <name> <port> <table>`. <!-- ex: `/convert simpleauth mysql simpleauth localhost root mylegitpassword simpleauth 3306 players` --> </br>
+INFO: The default table name created will is `simpleauth_players`. For this to work, make sure you have the mysql extension installed.
 
-# ServerAuth
+## ServerAuth
 
 ### YML
-To convert from YML, you put the folder with files in the folder called `convert` in `plugins/PiggyAuth`. Then you do `/convert serverauth yml <directory> <algorithm>`. The default algorithm is sha256.
+- Place your ServerAuth files into the `convert` folder in `plugins/PiggyAuth`.
+- Then you do `/convert serverauth yml <directory> <algorithm>`. ex: `/convert serverauth yml players/a/files sha256`</br>
+INFO: The default encryption algorithm is sha256
 
 ### MySQL
-To convert from MySQL, you put the database file in the folder called `convert` in `plugins/PiggyAuth`. Then you do `/convert serverauth mysql <db> <host> <user> <password> <name> <port> <table> <algorithm>`. The default table name is `simpleauth_players` and the default algorithm is sha256.
-
+- Run `/convert serverauth mysql <db> <host> <user> <password> <name> <port> <table> <algorithm>`. </br>
+INFO: The default table name is `simpleauth_players` The default encryption algorithm is sha256. For this to work, make sure you have the mysql extension installed.
 
